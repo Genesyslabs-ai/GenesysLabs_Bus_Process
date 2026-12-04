@@ -36,12 +36,12 @@
 
 | Field | Verified status |
 |---|---|
-| Branch and HEAD | `design/phase2-operating-blueprint` from committed V0.3 checkpoint `cd5ea46`; local `origin/integration/v0.3-baseline` also records `cd5ea46` (not freshly fetched) |
-| Git working tree status | App redesign, generated HTML, supplied logo, archive, sources/tests/docs and setup guidance remain unstaged; unrelated pre-existing untracked file left untouched |
+| Branch and product checkpoint | `design/phase2-operating-blueprint`; local application commit `22dce28` from V0.3 baseline `cd5ea46`; a documentation/attribute checkpoint records this release |
+| Git working tree status | Reviewed application committed locally; only the unrelated pre-existing untracked file is excluded. No remote push while origin is PUBLIC |
 | App / data | V0.4 UI; original twelve default stage records and four route definitions unchanged; V0.3 core JSON accepted, V0.4 optional custom fields documented |
 | Local browser test | 34 grouped checks passed (15 regression + 12 workflow-feedback + 7 release); canonical tonal app at both desktop sizes, all stage flows, mouse/keyboard pin toggling with draft preservation, archives/alias/data guards, contrast and mobile checks; zero JavaScript page errors |
 | Shared-Context clone present | Readable independent Git clone; original local modifications left untouched |
-| Commit / merge / push / deploy | V0.3 checkpoint exists; none performed by Codex during current phase |
+| Commit / merge / push / deploy | V0.5 application checkpoint `22dce28` created locally; no merge, push or deployment |
 
 ## Phase 2 setup evidence (2026-12-04)
 
@@ -106,6 +106,7 @@
 - All 34 grouped browser checks passed. Current results: `..\integration-review\release-v05\results.json` and `regression\results.json`, plus workflow-feedback results. Canonical app, both archives, Classic and offline alias work; default business records remain unchanged. Docker packaging is updated but untested.
 - **Actual origin:** `https://github.com/Genesyslabs-ai/GenesysLabs_Bus_Process.git`. Fresh authenticated GitHub CLI verification returned **PUBLIC**, account `jeckoaugustine`, permission ADMIN, default branch `main`. This supersedes the older private observation. Do not push this internal release until the private-publication requirement is resolved; changing visibility needs an explicit owner decision.
 - Release target remains `design/phase2-operating-blueprint`; no default-branch merge or website deployment. Shared-Context and the external prototype are unchanged; the unrelated untracked file is excluded.
+- **Local product checkpoint:** `22dce28` — `Promote tonal V0.5 blueprint with contextual workflows and pin toggle`. The subsequent documentation/attribute checkpoint records this product SHA and declares the frozen CRLF snapshots correctly for Git whitespace checks; runtime files and their checksums remain unchanged.
 
 ## Next milestones after release preflight
 

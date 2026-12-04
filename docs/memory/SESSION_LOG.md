@@ -9,6 +9,7 @@
 - **QA:** 15 regression + 12 workflow + 7 release groups passed; zero JavaScript errors. Default records unchanged. Docker packaged but untested.
 - **Preflight:** CLI `jeckoaugustine`, ADMIN; exact origin reports PUBLIC, superseding historical private evidence. Push held for an explicit private-target decision; no visibility change or deployment.
 - **Git:** release prepared on `design/phase2-operating-blueprint` from `cd5ea46`; unrelated untracked file excluded. Product checkpoint is recorded in PROJECT_STATE after creation. Shared-Context remains independent/unchanged.
+- **Checkpoint:** product committed locally as `22dce28`; a follow-up documentation/attribute commit records it and preserves the frozen CRLF snapshots without false whitespace warnings. No push to the PUBLIC origin.
 
 ## 2026-12-04 — Feature update first, separate tonal preview
 
