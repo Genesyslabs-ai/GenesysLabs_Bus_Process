@@ -1,5 +1,62 @@
 # Business Operating Blueprint — concise session log
 
+## 2026-12-04 — Tonal V0.5 accepted; publication visibility hold
+
+- **Owner:** accepted tonal as main, green archival, compact pin control, updated docs/design lessons and Git publication. No merge or hosting request.
+- **App:** tonal now `index.html`; `palette.html` redirects with query/hash. Updated green is frozen in `green-v04-features.html`; earlier green and Classic preserved by checksum.
+- **Pin:** one accessible SVG toggle replaces paired/text controls; mouse/keyboard state and preservation of stage/subprocess drafts verified.
+- **Knowledge:** added reusable project `interactive-workflow-review` skill and linked it from AGENTS. No personal/global skill or public-reference modifications; frontmatter checked structurally (bundled validator lacks PyYAML).
+- **QA:** 15 regression + 12 workflow + 7 release groups passed; zero JavaScript errors. Default records unchanged. Docker packaged but untested.
+- **Preflight:** CLI `jeckoaugustine`, ADMIN; exact origin reports PUBLIC, superseding historical private evidence. Push held for an explicit private-target decision; no visibility change or deployment.
+- **Git:** release prepared on `design/phase2-operating-blueprint` from `cd5ea46`; unrelated untracked file excluded. Product checkpoint is recorded in PROJECT_STATE after creation. Shared-Context remains independent/unchanged.
+
+## 2026-12-04 — Feature update first, separate tonal preview
+
+- **Preserved:** exact previous green app in `v04-green.html`; Classic/source defaults unchanged. Generated green feature update and separate `palette.html`; header edition chooser works on desktop/mobile.
+- **Features:** grouped map buttons and Whole process tools; contextual Exceptions alongside the lifecycle with one stage selection; removed duplicated route screen; subprocess Flow wraps with connected rows.
+- **Palette:** restrained reusable semantic tokens from the owner's brief; green remains the foundation. V0.5 badge is visual only, with identical scripts and shared V0.4 saved data; unsaved switching guarded.
+- **QA:** 15 regression + 12 workflow + 6 feature/palette groups passed; both editions' desktop layouts, all stage flow widths, exception sync, edit/storage/JSON compatibility, shared edits, touch and token contrast verified; zero JavaScript page errors.
+- **Proposal only:** People → Stages → Outputs/documents relation map may add value after validating links; no new view added or authorized.
+- **Boundary:** branch `design/phase2-operating-blueprint`, HEAD `cd5ea46`; all changes local/unstaged. Docker packaging updated but untested. No commit/push/deploy or Shared-Context changes. Owner comparison is next.
+
+## 2026-12-04 — Journey modes and visible route relationships
+
+- **Journey:** Whole process now lives inside Journey; removed duplicate navigation, retained graph controls, shared route highlighting, draft preservation and legacy `#process` access. Back/forward restores the mode.
+- **Business paths:** each existing route milestone displays its lifecycle number/name. A shared 12-stage strip traces mappings by hover, keyboard focus or persistent selection/touch; source mappings unchanged.
+- **Tiles:** removed redundant category headings; entity names are green, actions white, context retained across every commercial/shipment alternative.
+- **QA:** 15 regression + 12 focused groups passed, including desktop fit, all Whole process filters, history/legacy access, mapping interactions, touch and edit/JSON compatibility; zero JavaScript page errors. Updated docs and review diff.
+- **Boundary:** still `design/phase2-operating-blueprint` at `cd5ea46`; all changes local/unstaged. Classic/source defaults and Shared-Context unchanged. No commit/push/deploy; owner preview remains the next step.
+
+## 2026-12-04 — Owner-feedback workflow refinement
+
+- **Versioning:** current `index.html` plus `classic.html` keep both editions usable locally; original V0.3 runtime and external reference remain unchanged.
+- **Journey:** dotted canvas, descriptions, popup/pinned full detail with draft preservation, Flow/List subprocesses, whole-process explorer and explicit route forks/conditional activities.
+- **Modeling:** source-required failures/rework are visible; exact return/hold destinations remain labeled proposals, recorded in operating model §K and the decision log.
+- **People/content:** named stage headers open process detail; cells show actor-specific work and editable notes. Existing workstream colors and note-review state avoid invented RACI. Commercial/delivery subtexts restored; Business paths preserved.
+- **QA:** 15 regression + 10 focused groups passed, including compatibility, draft preservation, conditional-step rename, expanded-map geometry, note JSON validation and both editions; zero JavaScript page errors. Screenshots visually inspected.
+- **Boundary:** branch `design/phase2-operating-blueprint`, HEAD `cd5ea46`; all changes local/unstaged. No commit/push/deploy. Docker packaging updated but untested. Shared-Context untouched.
+- **Next:** owner reviews actual preview, then refinements or an explicitly authorized checkpoint with fresh CLI/origin/privacy verification.
+
+## 2026-12-04 — V0.4 local preview ready for review
+
+- **Owner direction:** design approved, supplied logo, CLI authentication reported complete; generate → actual owner review → refine → authorized push. No new commit, merge, push or deployment.
+- **App:** six fitted views, real logo, drawer editing, custom fields, search/filters and source-derived question queue. Original default stage/route data and business specification unchanged.
+- **Compatibility:** V0.3 runtime snapshot in `archive/v0.3`; V0.4 storage is separate with read-only legacy restoration; V0.3 JSON imports and V0.4 optional custom fields verified/documented.
+- **Build:** modular editable sources generate self-contained offline `index.html` via `python scripts/build.py`; no framework/runtime dependency added.
+- **QA:** 15 grouped browser checks passed, twelve desktop view/size combinations had zero document/body overflow; editing/cancel/persistence/JSON, keyboard and mobile/tablet checks passed. Storage-quota recovery and legacy restoration tested; zero JS page errors.
+- **Preview:** loopback HTTP 200 at `http://127.0.0.1:8764`; embedded browser unavailable, use owner's browser or standalone file. Preview retained for review; artifacts in `..\integration-review\phase2`.
+- **Next:** owner feedback on actual app, then scoped checkpoint/push after authorization and fresh identity/privacy checks. Shared-Context, external original prototype and unrelated untracked file left untouched.
+
+## 2026-12-04 — M2 setup and Phase 2 design sketch
+
+- **Goal:** visual redesign from the user's dashboard/skill references, with compact button-driven navigation, drawer editing and preserved business content; publication remains separately authorized.
+- **Git:** created `design/phase2-operating-blueprint` from V0.3 checkpoint `cd5ea46`; unrelated pre-existing untracked file left untouched. No new commit/merge/push.
+- **References:** cloned both public repos under `E:\Experiments\RBI`; Mac quickstart is inside `agent-skills/docs`. Neither reference repo was edited.
+- **Skills:** installed `visual-html-briefing` and new PowerShell-oriented `git-gh-checkpoint` for Copilot/Codex; new Git skill is also in `.github/skills`. Validated Codex skill frontmatter; only the Codex design copy omits the Copilot-only argument hint.
+- **Tools:** installed GitHub CLI 2.106.1; workspace terminal PATH verified. Current CLI auth check reports no login; user browser sign-in remains pending.
+- **Evidence:** rendered/inspected all five reference views at 1440x900; zero document overflow or JS page errors. Artifacts live in `E:\Experiments\RBI\.review`.
+- **Next:** review `../DESIGN_PHASE2.md` before UI code, as the user-supplied design skill explicitly requires sketch approval. V0.3 app/data, Shared-Context and original reference folder remain unchanged.
+
 ## 2026-11-22 — M1 local V0.3 baseline integration
 
 - **Scope:** user-approved baseline only; no business workflow, UI or data-format changes. No commit, merge, push or deployment authorized/performed.

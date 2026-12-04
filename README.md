@@ -1,6 +1,6 @@
 # GenesysLabs.ai Business Operating Blueprint
 
-V0.3 is an internal, offline-first HTML/CSS/JavaScript application for reviewing the GenesysLabs.ai customer-to-operations business model. Business-process accuracy and usability are the primary objectives; Git, Docker, CI/CD and hosting are supporting learning objectives.
+V0.5 is the accepted tonal edition of the internal GenesysLabs.ai customer-to-operations application. It uses the supplied logo, a connected workflow canvas, six main views and one pin toggle for popup/pinned editing. Business-process accuracy and usability are the primary objectives; Git, Docker, CI/CD and hosting are supporting learning objectives.
 
 ## Run locally
 
@@ -10,14 +10,24 @@ From this repository:
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open <http://127.0.0.1:8000>. No npm installation, framework, backend or Docker is required. You can also open `index.html` directly in a desktop browser; browser storage behavior for local files can vary.
+Open <http://127.0.0.1:8000>. No npm installation, framework, backend or Docker is required. You can also open `index.html` directly in a desktop browser: the logo, styles, data and application are embedded in this standalone file. Browser storage behavior for local files can vary.
 
-## Existing V0.3 features
+## V0.5 application
 
-- Twelve clickable lifecycle stages, stage inspector and editable subprocesses.
-- Five views: lifecycle map, four business paths, responsibility lanes, contracts/payments and physical supply chain.
+Open [index.html](index.html) for the accepted tonal app. The old [palette.html](palette.html) URL redirects there. The [updated green edition](green-v04-features.html), [previous green V0.4](v04-green.html) and Classic remain available through the edition chooser. Both green snapshots are frozen; see [edition preservation](docs/PREVIEW_EDITIONS.md).
+
+- Twelve clickable lifecycle stages, tabbed detail drawers and editable subprocesses.
+- Six main views: journey, business paths, people/handoffs, contracts/money, delivery/support and open decisions. Journey contains Lifecycle and Whole process map modes, plus a contextual Exceptions & rework tool.
+- Journey has a dotted canvas, description cards, directed links and conditional bypasses. Exceptions & rework opens the selected stage's proposed hold/return/exit paths beside the lifecycle, without repeating Business paths.
+- A pin icon switches details between popup and full pinned editor, with a tooltip, accessible pressed state and preservation of unsaved inputs. Subprocess Flow/List views share the same records; route choices are forks, not a sequence.
+- Journey's Whole process mode expands stages into actual subprocesses, sharing its route filters. Expand/collapse, exception routes, zoom and stage focus remain available; old `#process` links still work.
+- Business paths displays the lifecycle number/name on every route milestone. A shared stage strip links matching milestones on hover, keyboard focus or a persistent stage selection, rather than relying on color alone.
+- Contract and delivery tiles use one green entity heading, a white action and quieter supporting context.
+- People headers show stage names and open stages; cells open actor-specific touchpoints/notes. Colors encode existing workstreams or note review state, not an invented RACI.
 - Infrastructure, software/KeyValue, consulting-only and combined routes; both Austria staging and direct hardware shipment routes.
-- Stage editing, browser-local persistence, JSON export/import, zoom/pan and focus mode.
+- Stage editing, optional custom fields (add/rename/edit/remove), browser-local persistence, JSON export/import, zoom/pan, focus mode and search.
+- Default desktop views fit 1440x900 and 1366x768; narrower layouts stack. Detail drawers intentionally scroll when necessary.
+- Both versions stay usable in this repository: current [index.html](index.html), and [classic.html](classic.html) wrapping the preserved [V0.3 runtime](archive/v0.3/index.html). They link back to each other; separate branches or deployments are unnecessary for serving both paths.
 
 This is a working planning model, not an approved SOP. Commercial, legal, payment and partner questions must retain their documented provisional status.
 
@@ -25,31 +35,55 @@ This is a working planning model, not an approved SOP. Commercial, legal, paymen
 
 Edits live in this browser profile's `localStorage`; they do not update application source, Git or a partner's browser. Export JSON to back up or exchange a reviewed model. Changing browser profile, protocol, host or port can select a different storage area. Export valuable edits from the previous location before switching to this copy.
 
-The baseline retains the existing `genesyslabs-operating-blueprint-v02` storage key and `genesyslabs-blueprint` JSON schema with export version `0.3`. Historical V0.2 export compatibility requires a representative export to verify; the integration does not change the importer or data structure.
+V0.4 saves to `genesyslabs-operating-blueprint-v04`. On first use it can read valid V0.3 browser edits from the legacy `genesyslabs-operating-blueprint-v02` key, then writes separately; it never overwrites that legacy key. Export version is `0.4`, with the same `genesyslabs-blueprint` schema identifier, stable stage IDs and optional `customFields`. V0.3 core exports remain importable; keep V0.4 backups for custom-field metadata. See [data compatibility and versioning](docs/APP_VERSIONING.md).
+
+## Edit and rebuild
+
+Edit `src/shell.html`, `assets/styles.css`, `assets/workflow.css`, `src/app.js`, `src/workflow-ui.js` and the data sources, then run:
+
+```powershell
+python scripts/build.py
+```
+
+This regenerates the standalone `index.html`. Do not hand-edit the generated file. The original process data in `src/blueprint-data.js` is unchanged from the baseline.
 
 ## Source and context
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | App entry point |
-| `assets/styles.css` | Existing V0.3 styling |
+| `index.html` | Generated standalone entry point |
+| `src/shell.html` | Editable page structure |
+| `assets/styles.css` | V0.4 visual system |
+| `assets/genesyslabs-logo.png` | Unmodified supplied logo, cropped only in layout |
 | `src/blueprint-data.js` | Default stages and route data |
 | `src/app.js` | Views, editing, navigation, storage and JSON exchange |
+| `src/workflow-ui.js` | Canvas/explorer, popup/pin presentation, subprocess forks and participation notes |
+| `assets/workflow.css` | Workflow canvas, pinned editors and responsibility-map refinement |
+| `assets/palette.css` | Reusable semantic palette for the accepted V0.5 app |
+| `src/view-data.js` | Existing illustrative responsibility mapping |
+| `scripts/build.py` | Dependency-free standalone HTML build |
+| `tests/verify_phase2.py` | Isolated browser layout / editing / compatibility verification |
+| `tests/verify_workflow_feedback.py` | Workflow branches, pinning, actor-note and Classic/current regression checks |
+| `tests/verify_feature_palette.py` | Edition preservation, contextual exceptions, wrapped flows, cross-edition data and contrast checks |
 | `docs/OPERATING_MODEL.md` | Project business specification |
 | `docs/memory/DECISIONS.md` | Project decisions |
 | `docs/PROJECT_STATE.md` | Verified local state and next priorities |
 | `docs/BASELINE_VERIFICATION.md` | Integration verification and known limitations |
 | `docs/FOLLOW_UP_TASKS.md` | Improvements deferred from baseline integration |
 | `docs/DEPLOYMENT.md` | Local workflow and optional infrastructure learning |
+| `docs/APP_VERSIONING.md` | Data compatibility, archive and owner-review pipeline |
+| `docs/PREVIEW_EDITIONS.md` | Current/frozen entries, palette semantics and the deferred relationship-map proposal |
 
-![V0.3 source preview](docs/preview-v03.png)
+![Accepted tonal V0.5](docs/preview-v05.png)
 
 The official application repository is `E:\Experiments\GenesysLabs\Bus-Model`. The original `..\Bus-Oper-Model` remains a reference copy. Company-wide knowledge lives in the independent sibling repository `..\Shared-Context`; consult it through `AGENTS.md` without copying it into this application repository.
 
 ## Optional Docker exercise
 
-The prototype's Docker files are retained without changes. They have not been validated during baseline integration. Do not start them as part of the baseline review; the local Python server is sufficient. See `docs/DEPLOYMENT.md` for the later learning track.
+The optional Docker image now copies both entry points and the V0.3 archive. Docker build/runtime has not been tested for this change; the local Python server is sufficient for review. See `docs/DEPLOYMENT.md` for the later learning track.
 
 ## Review and publication
 
-Integration work remains local until reviewed. Do not commit, merge, push or deploy without explicit authorization. Verify the GitHub remote's current private visibility immediately before a future authorized push. This static app has no authentication or shared backend; public hosting is outside the current scope.
+The owner accepted tonal V0.5 and authorized publication on 2026-12-04. The actual origin was freshly verified as **PUBLIC**, using authenticated CLI account `jeckoaugustine` (ADMIN). Push is held until the private-publication requirement is resolved; no visibility change, merge or deployment has been performed. See `docs/PROJECT_STATE.md` for checkpoint status.
+
+The agreed pipeline is generate locally, owner review, refine, then an authorized checkpoint/push. The previous version is archived alongside its replacement; V0.3 is prepared now and remains unpushed with the new preview. Do not commit, merge, push or deploy before that review. Verify the GitHub remote's current private visibility immediately before a future authorized push. This static app has no authentication or shared backend; public hosting is outside the current scope.

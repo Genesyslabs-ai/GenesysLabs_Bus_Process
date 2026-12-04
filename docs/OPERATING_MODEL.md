@@ -129,3 +129,32 @@ Do **not** treat this as a forced schema migration for V0.3. First preserve curr
 - Do not silently transform the business logic while polishing the UI.
 - Avoid committing customer names, contracts, pricing, secrets or private supplier data without deliberate review.
 - Review this document with Joice/Jecko/Arshad before calling the model an approved SOP. External partner arrangements are exploratory unless formally confirmed.
+
+## K. Workshop topology and participation overlays (2026-12-04)
+
+The owner requested explicit non-optimistic workflows, combined stage/subprocess exploration and actor-specific participation notes. The underlying twelve stage records and four routes are unchanged. The application now distinguishes the following presentation semantics:
+
+- **Source route options:** NDA/due diligence where needed; software-only delivery can bypass physical logistics; consulting can close after its agreed report or convert; combined work can contain parallel streams. Stage 05 subprocess records are alternative/combinable route choices, not four mandatory activities in order.
+- **Conditional subprocess handling:** the existing warranty/RMA activity in stage 11 and logistics-exception escalation in stage 09 are shown off the routine sequence. Their connection geometry is illustrative. Renaming a known conditional activity retains an optional `flowKind` marker; no default business record is rewritten.
+- **Proposed exception/rework topology:** the events below were already required by §C. The exact visual return destinations and hold/exit handling are workshop proposals, not newly approved policy. They are labeled accordingly in the application and are defined in `src/workflow-ui.js` with source references.
+
+| Stage | Required event / situation | Proposed visual handling |
+| --- | --- | --- |
+| 02 | No fit / nurture; unclear needs | Hold/exit option; clarification within qualification |
+| 03 | NDA not agreed | Hold or an agreed exit; disclosure rights remain unresolved |
+| 06 | Assessment fee declined | Hold or renegotiate scope/terms; no automatic paid work |
+| 07 | Proposal rejected / revised scope | Proposed return to assessment/design |
+| 07 | Advance-payment failure; customer cancellation | Hold/close-out option subject to agreed terms |
+| 08 | Component delay / substitution | Rework/review within execution |
+| 09 | Customs hold / transit damage | Review within logistics; actual remedy and liability remain open |
+| 10 | Failed acceptance | Proposed remediation return to execution; contractual remedy remains open |
+| 11 | Warranty claim / RMA; incident escalation | Return route to agree; escalation/review within support |
+| 12 | Expansion; non-renewal | Proposed discovery return; orderly close-out option |
+
+These are 14 mapped situations, grouped in this table. Expanding the whole-process map shows the actual recorded subprocesses and these proposed branches. It is an interactive workshop model, not an execution engine. Editing a subprocess does not automatically author all of its possible conditional connections.
+
+The responsibility matrix uses existing stage `group` categories (commercial, governance, architecture, route selection, delivery, support/growth) for its workstream colors. Empty cells mean **no touchpoint mapped**, not proof of no responsibility. Cell annotations record additional working activities, comments and a note review state. A reviewed note does not approve the stage, establish a legal duty, or create a formal RACI assignment.
+
+**Relational presentation refinement:** Whole process is an expanded Journey mode, using the same stage records, route highlighting and editor. Business-path milestones retain their existing source stage IDs and display the corresponding lifecycle number/name before interaction. For example, Software → Partner agreement maps to stage 07, Proposal & Contracting; it is a route-specific label for that shared record, not an additional lifecycle stage. Hover/focus/selection traces these mappings across routes. A milestone-to-stage mapping is a high-level reference, not an exhaustive enumeration of all work needed for that route. No stage targets, default records or commercial policies were changed by this refinement.
+
+**Contextual exceptions refinement:** Exceptions now belong to the same selected stage as the map/detail pane, beside the visible lifecycle. The duplicate route overview was removed; Business paths remains the route comparison. Stages without mapped exceptions say so explicitly rather than substituting another stage. Proposed destinations can be highlighted without changing the source stage. Subprocess wrapping and the optional tonal palette are presentation changes only; all 14 exception records, their proposed status and the original business records remain unchanged.

@@ -2,6 +2,18 @@
 
 > **Business-first.** The customer-to-operations app is the deliverable. Git, Docker, CI/CD and hosting are parallel educational infrastructure.
 
+## Current entry point — accepted tonal V0.5 (2026-12-04)
+
+The V0.3 integration is checkpointed at `cd5ea46`. The owner accepted tonal V0.5 and authorized publication of the active `design/phase2-operating-blueprint` branch. Fresh CLI verification reports origin PUBLIC, account `jeckoaugustine`, ADMIN permission: push is held until the private-publication requirement is resolved. No visibility change, merge or deployment is authorized by implication. Follow `PROJECT_STATE.md` for the actual local checkpoint and publication state.
+
+Root `index.html` is generated: edit `src/shell.html`, `assets/styles.css`, `assets/workflow.css`, `src/app.js`, `src/workflow-ui.js` and data sources, then run `python scripts/build.py`. The supplied logo is retained in `assets/genesyslabs-logo.png`. `classic.html` keeps V0.3 usable through the unchanged runtime in `archive/v0.3`, with separate browser storage from V0.4. The default business data has not changed.
+
+Latest refinement: stronger Lifecycle/Whole process buttons and grouped tools; contextual Exceptions in the existing stage pane with one map/detail selection; no duplicate route screen; wrapped subprocess Flow. Six main views remain. Business paths retains its explicit stage mappings. Old `#process` and `#overview/branches` links still work. Stage 05 options are alternatives; warranty/RMA and logistics escalation are conditional. Failure destinations remain proposed (§K), and participation is not formal RACI.
+
+The build now generates tonal `index.html` and a `palette.html` compatibility redirect. V0.5 retains V0.4 JSON/storage compatibility. `assets/palette.css` centralizes semantic colors. Both `green-v04-features.html` and `v04-green.html` are frozen snapshots: never overwrite them. A single accessible pin toggle replaces the presentation-button pair and preserves stage/subprocess drafts. See `PREVIEW_EDITIONS.md`. Verification covers 15 regression + 12 workflow + 7 release groups. The reusable project design skill is `.github/skills/interactive-workflow-review/SKILL.md`; no personal skill/reference clone was modified. No new relationship view was added; the proposed People → Stages → Outputs/documents diagram needs owner discussion first.
+
+Generate locally, let the owner review the actual app, refine, then perform only an authorized checkpoint/push. No public hosting or authenticated backend is configured. Keep Shared-Context independent and exclude unrelated untracked files from staging.
+
 ## First: read the repository's root `AGENTS.md`
 
 It defines our shared-company vs project-specific memory hierarchy and the required adjacent local `Shared-Context` clone. After reading it, load `docs/OPERATING_MODEL.md`, `docs/PROJECT_STATE.md` and `docs/memory/DECISIONS.md`. If shared context isn't installed yet, mention that clearly and use the docs in this repository without silently guessing.

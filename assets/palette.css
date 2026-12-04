@@ -1,0 +1,47 @@
+/* V0.5 tonal preview only. Geometry, process data and status meanings are shared.
+   Palette source: docs/color_palatte_suggstions.md and owner's supplied swatches. */
+body[data-edition=tonal]{
+  --tone-sage-surface:#1b291c;--tone-sage-border:#536d40;--tone-sage-accent:#acd970;
+  --tone-violet-surface:#211d2d;--tone-violet-border:#584a76;--tone-violet-accent:#b4a0df;
+  --tone-amber-surface:#2a241a;--tone-amber-border:#75603a;--tone-amber-accent:#d9b66d;
+  --tone-blue-surface:#19252d;--tone-blue-border:#405e73;--tone-blue-accent:#8fb7d1;
+  --tone-teal-surface:#182926;--tone-teal-border:#3b6c60;--tone-teal-accent:#82c3b0;
+  --tone-rose-surface:#2b2024;--tone-rose-border:#754b56;--tone-rose-accent:#ce929f;
+  --context-surface:var(--tone-sage-surface);--context-border:var(--tone-sage-border);--context-accent:var(--tone-sage-accent);
+}
+/* A route keeps one accent throughout its filter, row and milestones. */
+[data-edition=tonal] :is([data-route="0"],[data-route-index="0"]){--context-surface:var(--tone-sage-surface);--context-border:var(--tone-sage-border);--context-accent:var(--tone-sage-accent)}
+[data-edition=tonal] :is([data-route="1"],[data-route-index="1"]){--context-surface:var(--tone-violet-surface);--context-border:var(--tone-violet-border);--context-accent:var(--tone-violet-accent)}
+[data-edition=tonal] :is([data-route="2"],[data-route-index="2"]){--context-surface:var(--tone-blue-surface);--context-border:var(--tone-blue-border);--context-accent:var(--tone-blue-accent)}
+[data-edition=tonal] :is([data-route="3"],[data-route-index="3"]){--context-surface:var(--tone-teal-surface);--context-border:var(--tone-teal-border);--context-accent:var(--tone-teal-accent)}
+[data-edition=tonal] .route-row{border-color:var(--context-border);background:color-mix(in srgb,var(--context-surface) 40%,var(--panel))}
+[data-edition=tonal] .route-row .route-marker{color:var(--context-accent)}
+[data-edition=tonal] .route-row .route-step{border-color:color-mix(in srgb,var(--context-border) 65%,var(--line));background:var(--context-surface)}
+[data-edition=tonal] .route-row .route-stage-ref{--stage-color:var(--context-accent)!important}
+[data-edition=tonal] .route-filters [data-route]:not([data-route=all]){border-color:var(--context-border);background:var(--context-surface);color:var(--context-accent)}
+[data-edition=tonal] .route-filters [data-route].active:not([data-route=all]){border-color:var(--context-accent);box-shadow:inset 0 -2px 0 var(--context-accent);background:color-mix(in srgb,var(--context-surface) 85%,var(--context-accent))}
+[data-edition=tonal] .business-paths-panel.is-tracing .route-step.is-related{border-color:var(--context-accent);box-shadow:0 0 0 1px var(--context-border)}
+/* Existing workstreams, not invented process states. */
+[data-edition=tonal] [data-workstream=architecture],[data-edition=tonal] [data-workstream=governance]{--context-surface:var(--tone-blue-surface);--context-border:var(--tone-blue-border);--context-accent:var(--tone-blue-accent)}
+[data-edition=tonal] [data-workstream=decision]{--context-surface:var(--tone-amber-surface);--context-border:var(--tone-amber-border);--context-accent:var(--tone-amber-accent)}
+[data-edition=tonal] [data-workstream=delivery]{--context-surface:var(--tone-teal-surface);--context-border:var(--tone-teal-border);--context-accent:var(--tone-teal-accent)}
+[data-edition=tonal] .workflow-node{border-color:var(--context-border);background:var(--context-surface)}
+[data-edition=tonal] .workflow-node.selected{border-color:var(--green);box-shadow:0 0 0 2px color-mix(in srgb,var(--green) 25%,transparent)}
+[data-edition=tonal] .drawer-shell .subprocess-card{border-color:var(--context-border);background:var(--context-surface)}
+[data-edition=tonal] .drawer-shell .subprocess-card>span,[data-edition=tonal] .drawer-shell .sequence-arrow{color:var(--context-accent)}
+[data-edition=tonal] .drawer-shell .subprocess-card.active{border-color:var(--context-accent);box-shadow:inset 0 0 0 1px var(--context-border)}
+[data-edition=tonal] .choice-flow .subprocess-card[data-route-tone="1"]{--context-surface:var(--tone-violet-surface);--context-border:var(--tone-violet-border);--context-accent:var(--tone-violet-accent)}
+[data-edition=tonal] .choice-flow .subprocess-card[data-route-tone="2"]{--context-surface:var(--tone-blue-surface);--context-border:var(--tone-blue-border);--context-accent:var(--tone-blue-accent)}
+[data-edition=tonal] .choice-flow .subprocess-card[data-route-tone="3"]{--context-surface:var(--tone-teal-surface);--context-border:var(--tone-teal-border);--context-accent:var(--tone-teal-accent)}
+[data-edition=tonal] .choice-flow .subprocess-card[data-route-tone="0"]{--context-surface:var(--tone-sage-surface);--context-border:var(--tone-sage-border);--context-accent:var(--tone-sage-accent)}
+/* Contract information and operational handoffs each use a single quiet accent. */
+[data-edition=tonal][data-view=money] .flow-card{background:var(--tone-blue-surface);border-color:var(--tone-blue-border)}
+[data-edition=tonal][data-view=money] .flow-title{color:var(--tone-blue-accent)}
+[data-edition=tonal][data-view=logistics] .flow-card{background:var(--tone-teal-surface);border-color:var(--tone-teal-border)}
+[data-edition=tonal][data-view=logistics] .flow-title{color:var(--tone-teal-accent)}
+[data-edition=tonal] .exception-item[data-outcome=rework]{background:var(--tone-rose-surface);border-color:var(--tone-rose-border)}
+[data-edition=tonal] .exception-item[data-outcome=rework]>strong{color:var(--tone-rose-accent)}
+[data-edition=tonal] .exception-item[data-outcome=hold]{background:var(--tone-amber-surface);border-color:var(--tone-amber-border)}
+[data-edition=tonal] .exception-item[data-outcome=growth]{background:var(--tone-teal-surface);border-color:var(--tone-teal-border)}
+[data-edition=tonal] .exception-item[data-outcome=growth]>strong{color:var(--tone-teal-accent)}
+@media print{[data-edition=tonal] :is(.flow-card,.route-row,.route-step,.workflow-node,.subprocess-card,.exception-item){background:white!important;color:black!important} [data-edition=tonal] :is(.flow-title,.route-marker,.exception-item>strong){color:#333!important}}
