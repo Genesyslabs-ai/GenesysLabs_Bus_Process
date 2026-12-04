@@ -1,6 +1,6 @@
 # GenesysLabs Business Operating Blueprint — current project state
 
-**Updated:** 2026-12-04. **Status:** Tonal V0.5 accepted as the main app; green editions archived and pin controls simplified. Release verified locally. Owner authorized publication, but push is held because the actual origin is PUBLIC. No visibility change, merge or deployment performed.
+**Updated:** 2026-12-04. **Status:** Tonal V0.5 accepted, green editions archived, 34 browser groups passed. After PUBLIC visibility was disclosed, the owner explicitly authorized public Git publication and a sharing link. GitHub Pages publication is in progress; the earlier private-target hold is resolved. No visibility change or default-branch merge.
 
 ## Project purpose and hierarchy
 
@@ -32,13 +32,13 @@
 
 ## Active milestone
 
-**M2 — V0.4 local review preview ready.**
+**M3 — Public V0.5 publication authorized, preserving old editions.**
 
 | Field | Verified status |
 |---|---|
 | Branch and product checkpoint | `design/phase2-operating-blueprint`; local application commit `22dce28` from V0.3 baseline `cd5ea46`; a documentation/attribute checkpoint records this release |
-| Git working tree status | Reviewed application committed locally; only the unrelated pre-existing untracked file is excluded. No remote push while origin is PUBLIC |
-| App / data | V0.4 UI; original twelve default stage records and four route definitions unchanged; V0.3 core JSON accepted, V0.4 optional custom fields documented |
+| Git working tree status | Reviewed app checkpointed; public publication authorized. Unrelated pre-existing untracked file remains excluded |
+| App / data | V0.5 UI; original twelve default stage records and four route definitions unchanged; V0.3 core JSON accepted, V0.4 additive export schema retained |
 | Local browser test | 34 grouped checks passed (15 regression + 12 workflow-feedback + 7 release); canonical tonal app at both desktop sizes, all stage flows, mouse/keyboard pin toggling with draft preservation, archives/alias/data guards, contrast and mobile checks; zero JavaScript page errors |
 | Shared-Context clone present | Readable independent Git clone; original local modifications left untouched |
 | Commit / merge / push / deploy | V0.5 application checkpoint `22dce28` created locally; no merge, push or deployment |
@@ -108,10 +108,17 @@
 - Release target remains `design/phase2-operating-blueprint`; no default-branch merge or website deployment. Shared-Context and the external prototype are unchanged; the unrelated untracked file is excluded.
 - **Local product checkpoint:** `22dce28` — `Promote tonal V0.5 blueprint with contextual workflows and pin toggle`. The subsequent documentation/attribute checkpoint records this product SHA and declares the frozen CRLF snapshots correctly for Git whitespace checks; runtime files and their checksums remain unchanged.
 
-## Next milestones after release preflight
+## Explicit public-sharing authorization (2026-12-04)
 
-1. Resolve publication visibility: make the existing repository private only if explicitly approved, or use an owner-specified private target. Publication itself is authorized; public exposure is not assumed.
-2. Push the verified release branch once the target is appropriate, then compare remote/local SHA. Keep all archives and exclude unrelated files; do not merge or deploy implicitly.
+- After being informed that origin is PUBLIC, the owner requested publishing a public link for the team, with V0.5 at the main index and old editions at separate links. This supersedes the preceding hold for this release. Repository visibility stays PUBLIC; no public/private conversion is requested.
+- Fresh preflight verified `jeckoaugustine`, ADMIN, exact origin `Genesyslabs-ai/GenesysLabs_Bus_Process`. Existing Pages is already PUBLIC and built from `integration/v0.3-baseline`, root path, HTTPS enforced. The approved release will update its source to `design/phase2-operating-blueprint` without merging `main`.
+- Main and edition paths are in `DEPLOYMENT.md`. The app remains browser-local for edits; a public URL does not create shared persistence or authentication. Shared-Context is not being published or modified.
+- Remote refs were fetched before publication. `origin/main` is `b49ee34` (the existing V0.3 baseline merge); the release branch preserves its own history. No force push or default-branch change.
+
+## Next milestones after public release
+
+1. Publish the approved release branch, update the existing Pages source and verify the deployed revision plus main/archive links. Keep all archives and exclude unrelated files.
+2. Maintain the local-build, owner-review, authorized-push workflow for subsequent changes; the deployment branch updates the public site when pushed.
 3. Validate an infrastructure path and a KeyValue-only path end-to-end with Joice/Jecko/Arshad. Preserve unresolved commercial/legal gates.
 4. Verify historical V0.2 JSON compatibility when a representative export is available; existing V0.3 roundtrip evidence remains in `BASELINE_VERIFICATION.md`.
 5. Decide the private hosting/access model separately after local app review. Do not copy the public reference's GitHub Pages deployment.

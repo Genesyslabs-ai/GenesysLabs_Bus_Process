@@ -8,7 +8,7 @@
 
 1. **Genesys Austria** is the **default customer-facing contracting and invoicing entity**. This is a working default, not a claim that all hardware advances should be received there or that every transaction has been legally validated.
 2. Two hardware logistics routes are in scope: **India → Austria staging → EU customer** AND **India → EU customer directly**, depending on the deal.
-3. This application is **internal-only for Genesys partners/team** at this stage. Do not publicly host internal workflows or customer-sensitive details.
+3. This is a **Genesys partners/team working model**, not an approved SOP. On 2026-12-04 the owner explicitly authorized public GitHub publication and a public Pages link for sharing the bundled model, superseding the earlier internal-only hosting restriction. Browser edits remain local. This does not authorize publishing future customer-sensitive additions or the independent Shared-Context repository.
 4. Prototype first: standalone offline-first HTML/CSS/JS, with editable workflow data, visual views and JSON import/export. A React/TypeScript migration, Docker, private hosting and CI/CD are optional later learning/evolution milestones, not today's primary work.
 5. There may be distinct business routes for **infrastructure**, **software via KeyValue**, **consulting-only**, and **combined infrastructure + software**. A single opportunity may branch, rejoin or lead to cross-selling.
 6. The company spelling in deliverables is **GenesysLabs.ai** (not Genesis Labs or Genesys when referring to the canonical brand).

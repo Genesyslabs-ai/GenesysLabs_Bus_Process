@@ -31,7 +31,7 @@ gh api user --jq .login
 gh repo view OWNER/REPO --json nameWithOwner,visibility,url
 ```
 
-Use the repository resolved from the actual origin, not a remembered default. Verify the signed-in account and current private visibility before pushing internal material. If CLI authentication is missing, let the user complete `gh auth login --hostname github.com --git-protocol https --web`; never print or store tokens in source. Explain `gh auth setup-git` before changing the user's existing credential configuration. A connected GitHub tool can verify metadata but does not log the CLI in.
+Use the repository resolved from the actual origin, not a remembered default. Verify the signed-in account and actual visibility against the owner's approved audience. Internal material needs a private target unless the owner explicitly approves public publication after the visibility is disclosed. If CLI authentication is missing, let the user complete `gh auth login --hostname github.com --git-protocol https --web`; never print or store tokens in source. Explain `gh auth setup-git` before changing the user's existing credential configuration. A connected GitHub tool can verify metadata but does not log the CLI in.
 
 If an installed CLI is absent from PATH, locate the installed executable and use its full path; refresh new-terminal PATH without replacing the existing entries. On Windows, the standard GitHub CLI installation is `C:\Program Files\GitHub CLI\gh.exe`.
 
@@ -61,4 +61,4 @@ Verify the remote SHA against the local commit before claiming the checkpoint is
 
 ## Hosting is a separate action
 
-Pushing a branch does not deploy a site. Do not change visibility or enable GitHub Pages as a shortcut for an internal app. Ask for the actual host/access requirements when preparing deployment, and use the user's explicit deployment authorization. A private repository does not authenticate the hosted site.
+Check whether the branch already has automatic hosting before pushing: a configured Pages source or deployment workflow can make a push deploy. Do not change visibility or enable GitHub Pages as a shortcut for an internal app. Use the user's approved host/audience and explicit deployment authorization. A private repository does not authenticate the hosted site.

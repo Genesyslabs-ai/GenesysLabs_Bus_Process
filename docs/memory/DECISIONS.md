@@ -20,5 +20,6 @@ Use this for **this application**. Company-wide decisions belong in a separate, 
 | 2026-12-04 | Consider People → Stages → Outputs/documents relationships only after validating mappings and discussing value with owner | Follow-up proposal; no new view implemented or authorized | Owner request to discuss before new views |
 | 2026-12-04 | Promote tonal V0.5 to main entry, archive updated green, simplify presentation to a pin toggle and prepare Git publication | Confirmed owner acceptance and publication authorization; no merge/deployment | Owner |
 | 2026-12-04 | Origin currently reports PUBLIC; hold the internal release push until private-target requirements are resolved | Verified preflight finding; visibility change awaits owner decision | Authenticated gh repo view; jeckoaugustine / ADMIN |
+| 2026-12-04 | Keep the repository PUBLIC and publish a public sharing link, with tonal V0.5 at index and old editions at separate paths | Confirmed owner authorization after visibility disclosure; supersedes the preceding hold for this release | Owner |
 
 **Not yet decided:** final advance-payment recipient, consulting credit/refund mechanics, KeyValue contracting model, Incoterms/importer responsibility, SLAs/warranty specifics, legal entity structures. Preserve open state in app and `docs/OPERATING_MODEL.md`.

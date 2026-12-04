@@ -4,7 +4,7 @@
 
 ## Current entry point — accepted tonal V0.5 (2026-12-04)
 
-The V0.3 integration is checkpointed at `cd5ea46`. The owner accepted tonal V0.5 and authorized publication of the active `design/phase2-operating-blueprint` branch. Fresh CLI verification reports origin PUBLIC, account `jeckoaugustine`, ADMIN permission: push is held until the private-publication requirement is resolved. No visibility change, merge or deployment is authorized by implication. Follow `PROJECT_STATE.md` for the actual local checkpoint and publication state.
+The V0.3 integration is checkpointed at `cd5ea46`; V0.5 application checkpoint is `22dce28`, documentation checkpoint `d9ad0a4`. After PUBLIC visibility was disclosed, the owner explicitly authorized publishing the release and a public sharing link. GitHub Pages uses `design/phase2-operating-blueprint` at the repository root; pushes to that branch deploy. No default-branch merge is implied. Follow `PROJECT_STATE.md` for verified deployment state and `DEPLOYMENT.md` for live edition paths.
 
 Root `index.html` is generated: edit `src/shell.html`, `assets/styles.css`, `assets/workflow.css`, `src/app.js`, `src/workflow-ui.js` and data sources, then run `python scripts/build.py`. The supplied logo is retained in `assets/genesyslabs-logo.png`. `classic.html` keeps V0.3 usable through the unchanged runtime in `archive/v0.3`, with separate browser storage from V0.4. The default business data has not changed.
 

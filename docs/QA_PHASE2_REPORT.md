@@ -1,6 +1,6 @@
 # V0.5 release verification and prior review evidence
 
-**Date:** 2026-12-04. **Result:** PASS, 34 grouped checks (15 regression + 12 workflow-feedback + 7 release). **Release state:** tonal V0.5 accepted; publication authorized but push held because origin is PUBLIC. No visibility change, merge or deployment.
+**Date:** 2026-12-04. **Result:** PASS, 34 grouped checks (15 regression + 12 workflow-feedback + 7 release). **Release state:** tonal V0.5 accepted; owner explicitly authorized PUBLIC Git/Pages sharing after visibility disclosure. Live verification is recorded in PROJECT_STATE.md. No visibility change or default-branch merge.
 
 ## Method
 

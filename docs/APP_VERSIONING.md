@@ -4,7 +4,7 @@
 
 The owner accepted tonal V0.5 on 2026-12-04. It is now the generated `index.html`; `palette.html` redirects there and preserves query/hash. The green feature update is byte-preserved at `green-v04-features.html`, alongside the earlier `v04-green.html` and Classic. Neither green snapshot is regenerated. See `PREVIEW_EDITIONS.md` for checksums and the archive chooser. A single pin toggle now controls popup/pinned presentation without changing the existing draft transactions.
 
-The JSON envelope/export version remains V0.4 and storage remains `genesyslabs-operating-blueprint-v04`; V0.5 is the UI version, not a schema migration. Publication was authorized, but fresh metadata reports origin PUBLIC; push waits for the private target decision in `PROJECT_STATE.md`.
+The JSON envelope/export version remains V0.4 and storage remains `genesyslabs-operating-blueprint-v04`; V0.5 is the UI version, not a schema migration. The owner explicitly approved PUBLIC Git publication and a Pages sharing link after visibility was disclosed. This resolves the earlier private-target hold; follow `PROJECT_STATE.md` and `DEPLOYMENT.md` for actual publication status.
 
 ## Owner review comes before publication
 

@@ -84,6 +84,6 @@ The optional Docker image now copies both entry points and the V0.3 archive. Doc
 
 ## Review and publication
 
-The owner accepted tonal V0.5 and authorized publication on 2026-12-04. The actual origin was freshly verified as **PUBLIC**, using authenticated CLI account `jeckoaugustine` (ADMIN). Push is held until the private-publication requirement is resolved; no visibility change, merge or deployment has been performed. See `docs/PROJECT_STATE.md` for checkpoint status.
+The owner accepted tonal V0.5 and, after PUBLIC visibility was disclosed, explicitly authorized public Git publication and a Pages link on 2026-12-04. Publication uses `design/phase2-operating-blueprint`, without merging the default branch. See [deployment and live paths](docs/DEPLOYMENT.md) and [verified state](docs/PROJECT_STATE.md).
 
-The agreed pipeline is generate locally, owner review, refine, then an authorized checkpoint/push. The previous version is archived alongside its replacement; V0.3 is prepared now and remains unpushed with the new preview. Do not commit, merge, push or deploy before that review. Verify the GitHub remote's current private visibility immediately before a future authorized push. This static app has no authentication or shared backend; public hosting is outside the current scope.
+The agreed pipeline is generate locally, owner review, refine, then an authorized checkpoint/push. The configured Pages branch deploys on push. Verify account/origin/audience before future releases and keep all archives. The site has no login or shared backend: each viewer gets the bundled model and saves edits only in their own browser. Export/import JSON to exchange a reviewed draft.

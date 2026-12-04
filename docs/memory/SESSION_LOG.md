@@ -1,5 +1,13 @@
 # Business Operating Blueprint — concise session log
 
+## 2026-12-04 — Public Git/Pages sharing explicitly authorized
+
+- **Owner:** after PUBLIC visibility disclosure, requested a public link for the team, with tonal V0.5 at the main index and old editions at separate paths. This resolves the prior private-target hold for this release.
+- **Preflight:** authenticated `jeckoaugustine` / ADMIN; origin remains PUBLIC. Existing Pages already serves V0.3 from `integration/v0.3-baseline`, HTTPS enforced.
+- **Release plan:** push `design/phase2-operating-blueprint` and select it as the existing Pages root source; preserve Classic and both green files. No default-branch merge or visibility change.
+- **Docs:** updated audience authorization, deployment paths and future publish workflow; added `.nojekyll` for static serving. Browser edits remain local; Shared-Context stays independent.
+- **Next:** verify remote SHA, Pages build revision, public entry points and live app/Classic interactions, then record the deployed checkpoint.
+
 ## 2026-12-04 — Tonal V0.5 accepted; publication visibility hold
 
 - **Owner:** accepted tonal as main, green archival, compact pin control, updated docs/design lessons and Git publication. No merge or hosting request.

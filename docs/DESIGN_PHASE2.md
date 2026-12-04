@@ -1,6 +1,6 @@
 # Phase 2: proposed operating blueprint experience
 
-**Date:** 2026-12-04. **Status:** owner accepted tonal V0.5 as the main entry. Green snapshots are archived; presentation controls are one accessible pin toggle. Release publication is authorized, but origin is PUBLIC and push is held pending the private target decision. Merging and hosting remain separate. Earlier sketches below are design history.
+**Date:** 2026-12-04. **Status:** owner accepted tonal V0.5 as the main entry. Green snapshots are archived; presentation uses one accessible pin toggle. The owner explicitly authorized PUBLIC Git publication and a Pages sharing link after visibility disclosure. No default-branch merge is implied. Earlier sketches below are design history; actual deployment status is in PROJECT_STATE.md.
 
 ## Purpose and visual references
 

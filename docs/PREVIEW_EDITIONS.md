@@ -1,6 +1,6 @@
 # Accepted V0.5 and archived editions
 
-Tonal V0.5 accepted on 2026-12-04. Publication was authorized, but the origin is currently PUBLIC; push is held pending resolution of the private target. No website deployment is implied.
+Tonal V0.5 accepted on 2026-12-04. After PUBLIC visibility was disclosed, the owner explicitly authorized public Git publication and a Pages sharing link. The existing main URL serves `index.html`; old editions stay at the separate paths below. See `PROJECT_STATE.md` for verified deployment status and `DEPLOYMENT.md` for links.
 
 | Entry | Purpose | Build behavior |
 | --- | --- | --- |
