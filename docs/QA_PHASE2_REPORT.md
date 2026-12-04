@@ -2,7 +2,11 @@
 
 **Date:** 2026-12-04. **Result:** PASS, 34 grouped checks (15 regression + 12 workflow-feedback + 7 release). **Release state:** tonal V0.5 accepted; owner explicitly authorized PUBLIC Git/Pages sharing after visibility disclosure. Live verification is recorded in PROJECT_STATE.md. No visibility change or default-branch merge.
 
-## Method
+## Public deployment smoke verification (2026-12-04)
+
+The built Pages revision and pushed release matched `9b0bb5a`. All nine public entry/runtime fetches returned HTTP 200 and matched Git content (the green snapshots exactly). Four live browser groups verified V0.5 and compatible JSON export, mouse/keyboard pin transitions with an unsaved draft, 51-step Whole process filtering, Classic and both green editions, and the old preview redirect. No failed script/style/image requests or JavaScript errors. Main and Classic screenshots were visually inspected. Evidence is outside the repo in `..\integration-review\publication`; tests used an isolated profile, not the owner's browser storage.
+
+## Local verification method
 
 Latest release verification uses `tests/verify_feature_palette.py` against the canonical tonal entry, both frozen green snapshots, Classic and the `palette.html` compatibility redirect. Seven release groups passed, including accessible mouse/keyboard pin toggling with unsaved drafts, twelve stage flow widths, edition-switch cancellation, shared saved data and all six contrast pairs. Raw evidence: `..\integration-review\release-v05\results.json`; current baseline regression is in its `regression` subfolder. The existing twelve workflow-feedback groups also passed. Screenshots of the main app and pin states were inspected. Older comparison evidence below describes the preceding two-preview milestone.
 

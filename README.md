@@ -2,6 +2,8 @@
 
 V0.5 is the accepted tonal edition of the internal GenesysLabs.ai customer-to-operations application. It uses the supplied logo, a connected workflow canvas, six main views and one pin toggle for popup/pinned editing. Business-process accuracy and usability are the primary objectives; Git, Docker, CI/CD and hosting are supporting learning objectives.
 
+**Live:** [Main V0.5](https://genesyslabs-ai.github.io/GenesysLabs_Bus_Process/) · [Classic V0.3](https://genesyslabs-ai.github.io/GenesysLabs_Bus_Process/classic.html) · [Archived green feature update](https://genesyslabs-ai.github.io/GenesysLabs_Bus_Process/green-v04-features.html). Published and browser-verified on 2026-12-04. Each person's edits remain browser-local; JSON export/import exchanges reviewed drafts.
+
 ## Run locally
 
 From this repository:

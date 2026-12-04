@@ -1,5 +1,14 @@
 # Business Operating Blueprint — concise session log
 
+## 2026-12-04 — V0.5 publicly published and verified
+
+- **Git:** release `9b0bb5a` pushed on `design/phase2-operating-blueprint`; remote SHA verified. No default-branch merge, force push or visibility change.
+- **Pages:** existing public site source changed from baseline to release branch root; requested build succeeded at the same SHA, HTTPS enforced.
+- **Links:** main `https://genesyslabs-ai.github.io/GenesysLabs_Bus_Process/`; original `/classic.html`; both frozen green paths and `/palette.html` compatibility redirect work.
+- **Live QA:** 9 public entry/runtime files HTTP 200 and matching Git content, 4 browser groups passed; pin/drafts, 51-step expansion/filtering, JSON export, Classic/green/redirect navigation. No failed assets or JavaScript errors; screenshots inspected. Local QA remains 34 groups.
+- **State:** public site serves bundled model, edits remain browser-local. Evidence in `..\integration-review\publication`. Publication notes are a subsequent docs-only checkpoint; application bytes remain unchanged.
+- **Next:** team model review and explicit decisions on open gates. Shared-Context/original prototype unchanged; unrelated file excluded.
+
 ## 2026-12-04 — Public Git/Pages sharing explicitly authorized
 
 - **Owner:** after PUBLIC visibility disclosure, requested a public link for the team, with tonal V0.5 at the main index and old editions at separate paths. This resolves the prior private-target hold for this release.

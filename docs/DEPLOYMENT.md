@@ -4,6 +4,8 @@
 
 On 2026-12-04 the owner explicitly authorized PUBLIC Git publication and a public sharing link after repository visibility was disclosed. This supersedes the earlier private-only hold for the bundled workshop model. Repository visibility is not being changed. Actual deployed commit/build verification is recorded in PROJECT_STATE.md.
 
+**Verified live:** Pages build completed successfully at release `9b0bb5a` on 2026-12-04. Main, Classic, both green snapshots and compatibility redirect were checked in an isolated browser. All 9 entry/runtime fetches matched the committed release; no failed runtime assets or JavaScript errors. See `..\integration-review\publication\live-results.json` for local evidence.
+
 The existing GitHub Pages site uses branch publishing (legacy/static mode), HTTPS enforced, no custom domain. The approved release source is the root of `design/phase2-operating-blueprint`; it replaces the previous `integration/v0.3-baseline` Pages source without merging into Git `main`.
 
 ## Shareable edition paths

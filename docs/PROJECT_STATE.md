@@ -1,6 +1,6 @@
 # GenesysLabs Business Operating Blueprint — current project state
 
-**Updated:** 2026-12-04. **Status:** Tonal V0.5 accepted, green editions archived, 34 browser groups passed. After PUBLIC visibility was disclosed, the owner explicitly authorized public Git publication and a sharing link. GitHub Pages publication is in progress; the earlier private-target hold is resolved. No visibility change or default-branch merge.
+**Updated:** 2026-12-04. **Status:** Tonal V0.5 is publicly live and verified on GitHub Pages; Classic and both green archives remain usable. Owner explicitly authorized public sharing after visibility disclosure. Release branch pushed; no visibility change or default-branch merge. Local QA: 34 groups; live verification: 4 groups plus 9 exact runtime/entry checks.
 
 ## Project purpose and hierarchy
 
@@ -32,16 +32,16 @@
 
 ## Active milestone
 
-**M3 — Public V0.5 publication authorized, preserving old editions.**
+**M3 — Public V0.5 published, preserving old editions.**
 
 | Field | Verified status |
 |---|---|
 | Branch and product checkpoint | `design/phase2-operating-blueprint`; local application commit `22dce28` from V0.3 baseline `cd5ea46`; a documentation/attribute checkpoint records this release |
-| Git working tree status | Reviewed app checkpointed; public publication authorized. Unrelated pre-existing untracked file remains excluded |
+| Git working tree status | Release branch pushed and remote SHA verified. Unrelated pre-existing untracked file remains excluded; only publication notes follow the release |
 | App / data | V0.5 UI; original twelve default stage records and four route definitions unchanged; V0.3 core JSON accepted, V0.4 additive export schema retained |
 | Local browser test | 34 grouped checks passed (15 regression + 12 workflow-feedback + 7 release); canonical tonal app at both desktop sizes, all stage flows, mouse/keyboard pin toggling with draft preservation, archives/alias/data guards, contrast and mobile checks; zero JavaScript page errors |
 | Shared-Context clone present | Readable independent Git clone; original local modifications left untouched |
-| Commit / merge / push / deploy | V0.5 application checkpoint `22dce28` created locally; no merge, push or deployment |
+| Commit / merge / push / deploy | Product `22dce28`; published Pages release `9b0bb5a`; remote and successful deployed revision matched. No default-branch merge or visibility change |
 
 ## Phase 2 setup evidence (2026-12-04)
 
@@ -115,10 +115,21 @@
 - Main and edition paths are in `DEPLOYMENT.md`. The app remains browser-local for edits; a public URL does not create shared persistence or authentication. Shared-Context is not being published or modified.
 - Remote refs were fetched before publication. `origin/main` is `b49ee34` (the existing V0.3 baseline merge); the release branch preserves its own history. No force push or default-branch change.
 
-## Next milestones after public release
+## Verified public publication (2026-12-04)
 
-1. Publish the approved release branch, update the existing Pages source and verify the deployed revision plus main/archive links. Keep all archives and exclude unrelated files.
-2. Maintain the local-build, owner-review, authorized-push workflow for subsequent changes; the deployment branch updates the public site when pushed.
+- **Source:** `design/phase2-operating-blueprint` pushed to the existing PUBLIC origin. Remote release SHA and successful Pages build both matched `9b0bb5a96eeb22e3d5a627753cf3ebca33bcdb12` (`Authorize public Pages release with main and archived edition links`). Application content remains product checkpoint `22dce28`; subsequent documentation-only pushes do not change app bytes.
+- **Hosting:** existing Pages source changed from `integration/v0.3-baseline` to release branch root. Requested build completed with `status: built`, no build error. PUBLIC site, HTTPS enforced, no custom domain. No default-branch merge or repository visibility change.
+- **Main:** <https://genesyslabs-ai.github.io/GenesysLabs_Bus_Process/> — accepted tonal V0.5 at `index.html`.
+- **Classic:** <https://genesyslabs-ai.github.io/GenesysLabs_Bus_Process/classic.html> — original V0.3 with a link back to current.
+- **Green:** `green-v04-features.html` and `v04-green.html` remain usable. Former `palette.html` redirects to the main entry and preserves the requested Journey mode.
+- **Live QA:** all 9 fetched entry/runtime files returned HTTP 200 and matched committed content; frozen green snapshots matched byte-for-byte. Four live browser groups passed: correct V0.5/export schema; pin/keyboard/draft handling and 51-step expansion/filtering; Classic/green/redirect navigation; no failed script/style/image requests or JavaScript errors. Main and Classic screenshots visually inspected.
+- Evidence: `..\integration-review\publication\live-results.json`, `live-main-v05.png`, `live-classic-v03.png`. Disposable browser contexts only; no owner browser data or server-side model changes. Existing local QA remains 34 passing groups.
+- Shared-Context and the external prototype are unchanged. Public hosting serves the bundled model; team edits remain separate browser-local drafts. Re-export important local drafts before changing origin.
+
+## Next milestones after verified publication
+
+1. Team reviews the published model and validates the infrastructure/software journeys, roles and unresolved gates; avoid treating it as an approved SOP.
+2. Maintain local-build, owner-review, authorized-push workflow for subsequent changes; the configured release branch deploys on push. Keep all archive paths and exclude unrelated files.
 3. Validate an infrastructure path and a KeyValue-only path end-to-end with Joice/Jecko/Arshad. Preserve unresolved commercial/legal gates.
 4. Verify historical V0.2 JSON compatibility when a representative export is available; existing V0.3 roundtrip evidence remains in `BASELINE_VERIFICATION.md`.
 5. Decide the private hosting/access model separately after local app review. Do not copy the public reference's GitHub Pages deployment.
